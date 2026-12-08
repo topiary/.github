@@ -1,7 +1,8 @@
 <a href="https://topiary.tweag.io">
     <img
-        src="/profile/banner.png"
+        src="/profile/topiary-static.svg"
         alt="Topiary"
+        align="center"
         width="75%"
     />
 </a>
