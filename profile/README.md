@@ -1,14 +1,17 @@
+<div align="center">
+
 <a href="https://topiary.tweag.io">
     <img
         src="/profile/topiary-static.svg"
         alt="Topiary"
-        align="center"
         width="75%"
     />
 </a>
 
 [![Latest Release][release:badge]][release]
 [![Discord][discord:badge]][discord]
+
+</div>
 
 Topiary aims to be a uniform formatter for simple languages, as part of
 the [Tree-sitter] ecosystem. It is named after the art of clipping or
